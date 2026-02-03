@@ -1,0 +1,24 @@
+body{
+    text-align: center;
+    background-color:aqua;
+    }
+.choice-button{
+        height: 100px;
+        width: 100px;
+        margin: 10px;
+        border: none;
+        background-color: black;
+        border-radius: 50px;
+        cursor: pointer;
+    }
+.choice-image{
+    height: 70px;
+    border-radius: 100px;    
+    }
+.reset{
+    border:none ;
+    background-color: chartreuse;
+    width: 100px;
+    height:45px;
+    border-radius: 50px;
+    }
